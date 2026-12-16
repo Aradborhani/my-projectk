@@ -1,0 +1,84 @@
+body {
+    background: darkslateblue;
+}
+ul {
+  list-style-type: none;
+  padding-right: 0;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+img {
+    width: 100%;
+}
+#list {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+#list .list-start {
+  color: white;
+  font-size: 120%;
+  background: purple;
+  padding: 7px;
+  border-radius: 7px;
+}
+#list #a1 {
+  padding: 7px 20px;
+}
+#list #a2 {
+  padding: 7px 30px;
+}
+#list #a3 {
+  padding: 7px 40px;
+}
+#a4 {
+    font-size: 110%;
+    background: red;
+    padding: 7px;
+    border-radius: 7px;
+}
+.h1 {
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+    border-top: 1px solid #000;
+}
+.span1 {
+    font-size: 130%;
+    color: white;
+    display: block;
+    border-top: 1.5px solid #ffffff;
+    padding-top: 15px;
+}
+#section .flexbox {
+    display: flex;
+    gap: 30px;
+    padding: 10px 12px;
+    color: white;
+}
+#section .img1 {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+#div {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+#div #section {
+    background: rgba(128, 0, 128, 0.415);
+    border-radius: 10px;
+    padding: 2px;
+}
+.htc-nk {
+    background: purple;
+    color: white;
+    padding: 7px;
+    border-radius: 7px;
+}

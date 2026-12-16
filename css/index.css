@@ -1,0 +1,70 @@
+body {
+    background: darkslateblue;
+}
+ul {
+  list-style-type: none;
+  padding-right: 0;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+#list {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+#list .list-start {
+  color: white;
+  font-size: 120%;
+  background: purple;
+  padding: 7px;
+  border-radius: 7px;
+}
+#list #a1 {
+  padding: 7px 20px;
+}
+#list #a2 {
+  padding: 7px 30px;
+}
+#list #a3 {
+  padding: 7px 40px;
+}
+#a4 {
+    font-size: 110%;
+    background: red;
+    padding: 7px;
+    border-radius: 7px;
+    color: #ffff;
+}
+.home {
+  border-top: 1px solid #ffffff;
+  justify-content: center;
+  padding-top: 15px;
+  display: flex;
+  color: white;
+}
+.shah {
+  width: 30%;
+}
+.name {
+  font-size: 130%;
+  color: #ffff;
+}
+.span1 {
+  font-size: 120%;
+  color: white;
+}
+table {
+    margin-top: 150px;
+    width: 100%;
+}
+td ,th ,table {
+    border: 2px solid #000;
+    border-collapse: collapse;
+    text-align: center;
+    color: white;
+}
+.del {
+  color: #ffff;
+}
